@@ -37,18 +37,40 @@ void bit_flip() {
     (void)flipped;
 }
 
+void count_bits() {
+    unsigned int n = 0b10110101u;
+    int bits = 0;
+    while (n != 0) {
+        bits += static_cast<int>(n & 1u);
+        n >>= 1;
+    }
+    (void)bits;
+}
+
+void collect_triples() {
+    std::vector<int> values;
+    for (int i = 1; i <= 5; ++i) values.push_back(i * 3);
+    int total = 0;
+    for (std::size_t i = 0; i < values.size(); ++i) total += values[i];
+    (void)total;
+}
+
 extern "C" int amber_grove();
-extern "C" void cedar_meadow();
-extern "C" void placid_boulder();
-extern "C" void vivid_summit();
+extern "C" void gentle_beacon();
+extern "C" void cobalt_thorn();
+extern "C" void cobalt_quartz();
+extern "C" void still_grove();
 
 int main() {
     factorial_sum();
     is_palindrome();
     text_contains();
     bit_flip();
-    cedar_meadow();
-    placid_boulder();
-    vivid_summit();
+    count_bits();
+    collect_triples();
+    gentle_beacon();
+    cobalt_thorn();
+    cobalt_quartz();
+    still_grove();
     return amber_grove();
 }
