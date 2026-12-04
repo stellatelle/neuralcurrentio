@@ -55,11 +55,22 @@ void collect_triples() {
     (void)total;
 }
 
+void shift_left() {
+    unsigned int n = 7u;
+    unsigned int shifted = n << 4;
+    (void)shifted;
+}
+
+void sum_pair() {
+    int left = 3;
+    int right = 9;
+    int total = left + right;
+    (void)total;
+}
+
 extern "C" int amber_grove();
-extern "C" void gentle_beacon();
-extern "C" void cobalt_thorn();
-extern "C" void cobalt_quartz();
-extern "C" void still_grove();
+extern "C" void noble_willow();
+extern "C" void placid_haven();
 
 int main() {
     factorial_sum();
@@ -68,9 +79,9 @@ int main() {
     bit_flip();
     count_bits();
     collect_triples();
-    gentle_beacon();
-    cobalt_thorn();
-    cobalt_quartz();
-    still_grove();
+    shift_left();
+    sum_pair();
+    noble_willow();
+    placid_haven();
     return amber_grove();
 }
